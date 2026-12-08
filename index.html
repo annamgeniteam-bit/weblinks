@@ -42,33 +42,33 @@
     // banner/ribbon for a few seconds, or a permanent error message on top 
     // of the canvas if type=='error'.
     function unityShowBanner(msg, type) {
-      // function updateBannerVisibility() {
-      //   warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
-      // }
-      // var div = document.createElement('div');
-      // div.innerHTML = msg;
-      // warningBanner.appendChild(div);
-      // if (type == 'error') div.style = 'background: red; padding: 10px;';
-      // else {
-      //   if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
-      //   setTimeout(function() {
-      //     warningBanner.removeChild(div);
-      //     updateBannerVisibility();
-      //   }, 5000);
-      // }
-      // updateBannerVisibility();
+       function updateBannerVisibility() {
+         warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+       }
+       var div = document.createElement('div');
+       div.innerHTML = msg;
+       warningBanner.appendChild(div);
+       if (type == 'error') div.style = 'background: red; padding: 10px;';
+       else {
+         if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+         setTimeout(function() {
+           warningBanner.removeChild(div);
+           updateBannerVisibility();
+         }, 5000);
+       }
+       updateBannerVisibility();
     }
 
     var buildUrl = "Build";
-    var loaderUrl = buildUrl + "/tutorialLumber.loader.js";
+    var loaderUrl = buildUrl + "/d56831b4e2d4cf07cba7b32cf0705399.loader.js";
     var config = {
-      dataUrl: buildUrl + "/tutorialLumber.data.unityweb",
-      frameworkUrl: buildUrl + "/tutorialLumber.framework.js.unityweb",
-        codeUrl: buildUrl + "/tutorialLumber.wasm.unityweb",
+      dataUrl: buildUrl + "/6271b7483fcbc8c5bc2e14f69f2640db.data.unityweb",
+      frameworkUrl: buildUrl + "/eb32723da98eb6ef1186096eed0a422f.framework.js.unityweb",
+        codeUrl: buildUrl + "/79d1c6ecb0244676ad5503143d069c7c.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
-      companyName: "GenIteam",
-      productName: "Lumber factory - Merge Game",
-      productVersion: "1.0",
+      companyName: "DefaultCompany",
+      productName: "JailBreak Tricky Brain Puzzle",
+      productVersion: "1.1",
       showBanner: unityShowBanner,
     };
 
@@ -91,7 +91,7 @@
 
       // To lower canvas resolution on mobile devices to gain some
       // performance, uncomment the following line:
-      // config.devicePixelRatio = 1;
+      config.devicePixelRatio = 1;
 
     } else {
       // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
@@ -228,6 +228,7 @@
             unityGameInstance = unityInstance;
             loadingBar.style.display = "none";
           }).catch((message) => {
+		unityShowBanner(message,'error');
             console.error(message);
           });
       };
