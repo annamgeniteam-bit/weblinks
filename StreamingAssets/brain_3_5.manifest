@@ -1,0 +1,81 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.0.59f2
+CRC: 1352711466
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ff092c0c337a5efeed83c95ad5714706
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 88ffb8532881742a1b0976fccf49037f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7d052df82e32b8b6279a0cc5a7f9b145
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 61
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0d72e64ec26b7bc47abf9099df72eca7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a70897c6dc0f3e041a1eeb09f8433049, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ad86b88d0b9f9954884f258a5c1e79d9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b18c537a5d608ef4fb41f9515e19152e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ef70056edda1b4d4da45260b5ea5c4e2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 89476f5cb4792484ebe862f88cc3e6f7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cba68f3a5ec4e0045a29053df5c662da, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0c74ed18d1411e24387adfb41f362536, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6c82527ed7122d24bb97398e6f49ecd7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e312c2ca3e6eedf45afefedefa698ea5, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.ArgumentCache
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentListenerMode
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+Assets:
+- Assets/WebGLUpdate/BrainLevels/5.prefab
+- Assets/WebGLUpdate/BrainLevels/4.prefab
+- Assets/WebGLUpdate/BrainLevels/3.prefab
+Dependencies: []

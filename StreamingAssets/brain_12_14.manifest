@@ -1,0 +1,89 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.0.59f2
+CRC: 1630953868
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 230fda9ddf2cd079ef4784e79169197b
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 19d439d1d2aa6a7005110f5452a9dfbe
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ffb38f774b0fbd508b95661046fad28f
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 58
+  Script: {instanceID: 0}
+- Class: 61
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 102
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: a70897c6dc0f3e041a1eeb09f8433049, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 89476f5cb4792484ebe862f88cc3e6f7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cba68f3a5ec4e0045a29053df5c662da, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0c74ed18d1411e24387adfb41f362536, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e312c2ca3e6eedf45afefedefa698ea5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ca04c2aaf4d6c764fb0ad51ce3e9063f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5e902e3d8a2e5ba47a2542ef391c06d0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5610712bdc366f442b347e7bff4bd7eb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8d67c664da6a10e478e0a35e7fac29b8, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: GenITeam.SchoolPuzzle.Interactions.GridMazeMover/PadButton
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.ArgumentCache
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentListenerMode
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+Assets:
+- Assets/WebGLUpdate/BrainLevels/12.prefab
+- Assets/WebGLUpdate/BrainLevels/14.prefab
+- Assets/WebGLUpdate/BrainLevels/13.prefab
+Dependencies: []
