@@ -42,33 +42,33 @@
     // banner/ribbon for a few seconds, or a permanent error message on top 
     // of the canvas if type=='error'.
     function unityShowBanner(msg, type) {
-       function updateBannerVisibility() {
-         warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
-       }
-       var div = document.createElement('div');
-       div.innerHTML = msg;
-       warningBanner.appendChild(div);
-       if (type == 'error') div.style = 'background: red; padding: 10px;';
-       else {
-         if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
-         setTimeout(function() {
-           warningBanner.removeChild(div);
-           updateBannerVisibility();
-         }, 5000);
-       }
-       updateBannerVisibility();
+      // function updateBannerVisibility() {
+      //   warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+      // }
+      // var div = document.createElement('div');
+      // div.innerHTML = msg;
+      // warningBanner.appendChild(div);
+      // if (type == 'error') div.style = 'background: red; padding: 10px;';
+      // else {
+      //   if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+      //   setTimeout(function() {
+      //     warningBanner.removeChild(div);
+      //     updateBannerVisibility();
+      //   }, 5000);
+      // }
+      // updateBannerVisibility();
     }
 
     var buildUrl = "Build";
-    var loaderUrl = buildUrl + "/2aab58c29f84b79b096f1a560553444b.loader.js";
+    var loaderUrl = buildUrl + "/recyclebgchange.loader.js";
     var config = {
-      dataUrl: buildUrl + "/eb5f89cfece86b0abc24bc3633bdcfeb.data.unityweb",
-      frameworkUrl: buildUrl + "/2fb691f95c9b3ea469470184eee55a2c.framework.js.unityweb",
-        codeUrl: buildUrl + "/139bdfa4cd32bad885e0bd948e825c2a.wasm.unityweb",
+      dataUrl: buildUrl + "/recyclebgchange.data.unityweb",
+      frameworkUrl: buildUrl + "/recyclebgchange.framework.js.unityweb",
+        codeUrl: buildUrl + "/recyclebgchange.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
-      companyName: "DefaultCompany",
-      productName: "JailBreak Tricky Brain Puzzle",
-      productVersion: "1.1",
+      companyName: "PuzzleCorp",
+      productName: "Idle Recycle Tycoon",
+      productVersion: "1.0",
       showBanner: unityShowBanner,
     };
 
@@ -91,7 +91,7 @@
 
       // To lower canvas resolution on mobile devices to gain some
       // performance, uncomment the following line:
-      config.devicePixelRatio = 1;
+      // config.devicePixelRatio = 1;
 
     } else {
       // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
@@ -228,7 +228,6 @@
             unityGameInstance = unityInstance;
             loadingBar.style.display = "none";
           }).catch((message) => {
-		unityShowBanner(message,'error');
             console.error(message);
           });
       };
